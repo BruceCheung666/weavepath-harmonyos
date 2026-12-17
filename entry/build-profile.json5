@@ -1,0 +1,22 @@
+{
+  "apiType": "stageMode",
+  "targets": [
+    {
+      "name": "default",
+      "resource": {
+        "directories": ["./src/main/resources", "./src/default/resources"]
+      },
+      "source": {
+        "abilities": [
+          { "name": "EntryAbility", "label": "$string:lab_name", "icon": "$media:weave_icon" }
+        ]
+      }
+    },
+    {
+      "name": "apptest",
+      "resource": {
+        "directories": ["./src/main/resources", "./src/apptest/resources"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "WeavePath"
+    },
+    {
+      "name": "quick_connect",
+      "value": "Connect VPN"
+    },
+    {
+      "name": "quick_disconnect",
+      "value": "Disconnect VPN"
+    },
+    {
+      "name": "quick_exit",
+      "value": "Exit node"
+    },
+    {
+      "name": "quick_files",
+      "value": "Send and receive"
+    },
+    {
+      "name": "card_name",
+      "value": "VPN connection"
+    },
+    {
+      "name": "card_description",
+      "value": "Check the last VPN status, connect, disconnect or choose an exit node."
+    }
+  ]
+}

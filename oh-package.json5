@@ -1,0 +1,8 @@
+{
+  "modelVersion": "6.0.2",
+  "name": "weavepath-harmonyos",
+  "version": "0.2.1",
+  "description": "织径 WeavePath · HarmonyOS 原生 Tailscale 客户端",
+  "license": "MIT",
+  "dependencies": {}
+}

@@ -1,0 +1,1 @@
+{"name":"entry","version":"1.0.0","dependencies":{"librouteprobe.so":"file:./src/main/cpp/types/librouteprobe"}}

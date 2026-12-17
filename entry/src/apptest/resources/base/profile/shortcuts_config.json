@@ -1,0 +1,64 @@
+{
+  "shortcuts": [
+    {
+      "shortcutId": "connect",
+      "label": "$string:quick_connect",
+      "icon": "$media:quick_connect",
+      "wants": [
+        {
+          "bundleName": "pub.cld.weavepath",
+          "moduleName": "entry",
+          "abilityName": "EntryAbility",
+          "parameters": {
+            "weavePage": "connect"
+          }
+        }
+      ]
+    },
+    {
+      "shortcutId": "disconnect",
+      "label": "$string:quick_disconnect",
+      "icon": "$media:quick_disconnect",
+      "wants": [
+        {
+          "bundleName": "pub.cld.weavepath",
+          "moduleName": "entry",
+          "abilityName": "EntryAbility",
+          "parameters": {
+            "weavePage": "disconnect"
+          }
+        }
+      ]
+    },
+    {
+      "shortcutId": "exit",
+      "label": "$string:quick_exit",
+      "icon": "$media:quick_exit",
+      "wants": [
+        {
+          "bundleName": "pub.cld.weavepath",
+          "moduleName": "entry",
+          "abilityName": "EntryAbility",
+          "parameters": {
+            "weavePage": "exit"
+          }
+        }
+      ]
+    },
+    {
+      "shortcutId": "files",
+      "label": "$string:quick_files",
+      "icon": "$media:quick_files",
+      "wants": [
+        {
+          "bundleName": "pub.cld.weavepath",
+          "moduleName": "entry",
+          "abilityName": "EntryAbility",
+          "parameters": {
+            "weavePage": "files"
+          }
+        }
+      ]
+    }
+  ]
+}

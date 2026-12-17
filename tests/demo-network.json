@@ -1,0 +1,148 @@
+{
+  "State": "Running",
+  "Attached": true,
+  "SessionSeconds": 3785,
+  "TunSent": 1310720,
+  "TunReceived": 1610612736,
+  "Options": {
+    "AcceptDNS": true,
+    "AcceptRoutes": true
+  },
+  "MagicDNSEnabled": true,
+  "DNSActive": true,
+  "Subnets": [
+    "192.0.2.0/24"
+  ],
+  "IPs": [
+    "100.76.1.2",
+    "fd7a:115c:a1e0::2"
+  ],
+  "ExitSession": "qa-only",
+  "Files": {
+    "Enabled": true,
+    "Inbox": [
+      {
+        "Name": "report.txt",
+        "Size": 1234
+      }
+    ],
+    "Error": "",
+    "Receiving": 0
+  },
+  "Accounts": {
+    "Current": "a",
+    "Serial": 0,
+    "Error": "",
+    "Profiles": [
+      {
+        "ID": "a",
+        "Login": "alice@example.test",
+        "Tailnet": "Studio"
+      },
+      {
+        "ID": "b",
+        "Login": "bob@example.test",
+        "Tailnet": "Home"
+      }
+    ]
+  },
+  "Peers": [
+    {
+      "ID": "testpeer1",
+      "Name": "workstation",
+      "DNSName": "workstation.demo.ts.net",
+      "Online": true,
+      "IPv4": "100.76.1.5",
+      "IPv6": "fd7a:115c:a1e0::5",
+      "Port4": 4545,
+      "Port6": 0,
+      "OS": "Linux",
+      "Owner": "alice@example.test",
+      "OwnerName": "Alice",
+      "Mine": true,
+      "Routes": [
+        "192.0.2.0/24"
+      ],
+      "Favorite": true,
+      "CanSend": true,
+      "Path": "direct",
+      "ExitID": "testpeer1",
+      "AutoEligible": true
+    },
+    {
+      "ID": "qa-sleep",
+      "OfflineTarget": true,
+      "Owner": "bob@example.test",
+      "OwnerName": "Bob",
+      "Name": "Laptop",
+      "DNSName": "laptop.example.test",
+      "Online": false,
+      "OS": "macOS",
+      "IPv4": "100.76.1.9",
+      "IPv6": "",
+      "Port4": 0,
+      "Port6": 0
+    }
+  ],
+  "Local": {
+    "Node": {
+      "Name": "weavepad",
+      "DNSName": "weavepad.example.test",
+      "ID": "mydevice",
+      "IPv4": "100.76.1.2",
+      "IPv6": "fd7a:115c:a1e0::2",
+      "OS": "HarmonyOS",
+      "Owner": "alice@example.test",
+      "Online": true
+    },
+    "Hostname": "weavepad",
+    "Version": "1.99 (test)",
+    "Tailnet": "Studio",
+    "DNSSuffix": "example.test",
+    "Health": [],
+    "ShieldsUp": false,
+    "DNS": {
+      "Search": [
+        "example.test"
+      ],
+      "Defaults": [
+        "192.0.2.53"
+      ],
+      "Routes": [
+        {
+          "Domain": "demo.test",
+          "Builtin": true
+        }
+      ]
+    }
+  },
+  "Action": {
+    "Serial": 0,
+    "Error": ""
+  },
+  "Nameservers": [
+    "100.100.100.100"
+  ],
+  "SearchDomains": [
+    "example.test"
+  ],
+  "Exit": {
+    "ID": "",
+    "Name": "",
+    "AllowLAN": false,
+    "Online": false
+  },
+  "ExitHost": {
+    "Advertising": false,
+    "Approved": false,
+    "Active": false,
+    "DNSReady": false
+  },
+  "ExitSerial": 0,
+  "SubnetHost": {
+    "Suggestions": [
+      "10.9.8.0/24"
+    ],
+    "Routes": []
+  }
+}

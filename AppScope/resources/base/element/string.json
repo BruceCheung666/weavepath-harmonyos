@@ -1,0 +1,36 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "织径"
+    },
+    {
+      "name": "lab_name",
+      "value": "织径"
+    },
+    {
+      "name": "quick_connect",
+      "value": "连接 VPN"
+    },
+    {
+      "name": "quick_disconnect",
+      "value": "断开 VPN"
+    },
+    {
+      "name": "quick_exit",
+      "value": "出口节点"
+    },
+    {
+      "name": "quick_files",
+      "value": "收发文件"
+    },
+    {
+      "name": "card_name",
+      "value": "VPN 连接"
+    },
+    {
+      "name": "card_description",
+      "value": "查看最近的连接状态，快速连接、断开或选择出口节点。"
+    }
+  ]
+}

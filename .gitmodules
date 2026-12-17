@@ -1,0 +1,8 @@
+[submodule "third_party/tailscale"]
+	path = third_party/tailscale
+	url = https://github.com/tailscale/tailscale.git
+	shallow = true
+[submodule "third_party/tailscale-android"]
+	path = third_party/tailscale-android
+	url = https://github.com/tailscale/tailscale-android.git
+	shallow = true
